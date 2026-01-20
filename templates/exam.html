@@ -1,0 +1,11 @@
+<script src="/static/exam.js"></script>
+<form action="/submit" method="post">
+{% for q in questions %}
+<p>{{q[1]}}</p>
+<input type="radio" name="{{q[0]}}" value="a">{{q[2]}}<br>
+<input type="radio" name="{{q[0]}}" value="b">{{q[3]}}<br>
+<input type="radio" name="{{q[0]}}" value="c">{{q[4]}}<br>
+<input type="radio" name="{{q[0]}}" value="d">{{q[5]}}<br>
+{% endfor %}
+<button>Submit</button>
+</form>

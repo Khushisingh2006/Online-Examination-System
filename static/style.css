@@ -1,0 +1,8 @@
+body{
+    font-family: Arial;
+    text-align: center;
+}
+input, button, select{
+    padding: 8px;
+    margin: 5px;
+}
